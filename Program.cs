@@ -4,7 +4,9 @@ using TodoApi.Endpoints;
 // program.cs
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddEndpointsApiExplorer();
+
+// builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddValidation();
 
 builder.Services.ConfigureHttpJsonOptions(options =>
 {
