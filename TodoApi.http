@@ -1,0 +1,43 @@
+GET  http://localhost:5177/todos/
+
+###
+GET http://localhost:5177/todos/01a2522e-c3ca-7c17-bc36-aa390d5f3dee
+
+###
+POST http://localhost:5177/todos/
+Content-Type: application/json
+
+{
+    "Title": "Go to the grocery store",
+    "Description": "Get groceries",
+    "IsComplete": false,
+    "DueDate": "2026-11-29",
+    "Priority": "High",
+    "CreatedAt": "2026-11-27",
+    "UpdatedAt": "2026-11-27"
+}
+
+###
+PUT http://localhost:5177/todos/01a25216-10f3-780a-99ca-f6f26f10b9ab
+Content-Type: application/json
+
+{
+    "Title": "Go to the grocery store",
+    "Description": "Get groceries",
+    "IsComplete": true,
+    "DueDate": "2026-11-29",
+    "Priority": "Low",
+    "CreatedAt": "2026-11-27",
+    "UpdatedAt": "2026-11-27"
+}
+
+###
+PATCH http://localhost:5177/todos/01a25226-49d9-7024-89e4-afdf46349378
+Content-Type: application/json
+
+{
+    "Title": "Go to the grocery store on Saturday"
+}
+
+###
+DELETE http://localhost:5177/todos/01a2522e-c3ca-7c17-bc36-aa390d5f3dee
